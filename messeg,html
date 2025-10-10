@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+    <style>
+        body {
+            background: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+        .box {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .nav {
+            background-color: #3333;
+            padding: 5px;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+            position: fixed;
+
+
+
+        }
+        .nav a {
+            color: rgb(128, 126, 245);
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+        .navbar a :hover{
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+    <a href="messeg,html" > HOME</a>
+    <a href="#" > about</a>
+    <a href="#" > contac us</a>
+</nav>
+    
+    <div class="box">
+        <h2>Hagag!</h2>
+        <p>Waxaad abaartay halkii ugu saxneyd,<br> hadana waad ufasaxantahay inaad gudaha gasho..</p>
+    </div>
+    <button class="kaale-btn" aria-label="open menu">*</button>
+</body>
+</html>
